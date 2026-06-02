@@ -201,8 +201,6 @@ eliminar(row: any) {
 
   dialogProducto=inject(MatDialog);
   productoDialog(datos?:any){
-    console.log('lll');
-    
     if(datos){
       const nuevoMaterial=this.dialogProducto.open(FomularioProducto,{
       data:{data:datos},

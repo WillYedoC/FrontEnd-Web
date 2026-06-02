@@ -43,9 +43,9 @@
           <mat-label> Tipo Movimiento </mat-label>
           <mat-select formControlName="tipoMovimiento">
             <mat-option value="SALIDA"> SALIDA</mat-option>
-            <mat-option value="DEVOLUCION"> DEVOLUCIÓN </mat-option>
+            <!--mat-option value="DEVOLUCION"> DEVOLUCIÓN </mat-option>
             <mat-option value="DANADO"> DAÑADO </mat-option>
-            <mat-option value="PERDIDA"> PÉRDIDA </mat-option>
+            <mat-option value="PERDIDA"> PÉRDIDA </mat-option-->
           </mat-select>
         </mat-form-field>
 
@@ -118,13 +118,14 @@
         <!-- ===================================== -->
         <!-- EMERGENCIA -->
         <!-- ===================================== -->
-
+        
+       
         <mat-form-field appearance="outline">
           <mat-label> Emergencia </mat-label>
           <input type="text" matInput formControlName="id_emergencia" [matAutocomplete]="autoEmergencia">
           <mat-autocomplete #autoEmergencia="matAutocomplete" [displayWith]="mostrarEmergencia">
             <mat-option *ngFor="let e of listaFiltradoEmergencia" [value]="e">
-              {{ e.id_emergencia }} - {{ e.nombrePersona }} - {{ e.direccion }}
+              {{ e.tiposEmergencia[0]?.tipoEmergencia?.codigo || 'Sin código'}} - {{ e.nombrePersona }} - {{ e.direccion }}
             </mat-option>
           </mat-autocomplete>
         </mat-form-field>

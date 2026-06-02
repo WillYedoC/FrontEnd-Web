@@ -34,7 +34,7 @@
           formControlName="loteMaterial"
           [matAutocomplete]="autoMaterial">
 
-        <mat-autocomplete
+        <mat-autocomplete requireSelection 
           #autoMaterial="matAutocomplete"
           [displayWith]="mostrarLote"
           (optionSelected)="onLoteSeleccionado($event)">

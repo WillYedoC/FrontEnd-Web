@@ -53,7 +53,7 @@ export class FomularioMaterial implements OnInit {
   constructor(private fb: FormBuilder) {
     this.materialForm = this.fb.group({
       tipo: ['', Validators.required],
-      estado: ['Nuevo'],
+      //estado: ['Nuevo'],
       marca: [''],
       modelo: [''],
       numSerie: [''],

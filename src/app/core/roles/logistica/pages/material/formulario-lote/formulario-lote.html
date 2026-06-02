@@ -5,7 +5,7 @@
 @if(data.data=='material'){
    
 <div>
-     <p>Vamos a crear un nuevo Lote Material </p>
+     <p>Crear un nuevo Lote Material </p>
     <mat-dialog-content style="max-height: 70vh; overflow: auto; padding: 0;">
   <table style="width: 100%; border-collapse: collapse;">
     <thead>
@@ -73,7 +73,7 @@
 </div>
 }@else{
 <div>
-    <p>Vamos a crear un nuveo Lote Producto ID modificador </p>
+    <p>Crear un nuveo Lote Producto ID modificador </p>
    <mat-dialog-content style="max-height: 60vh; overflow: auto; padding: 0; border: 1px solid #e0e0e0; border-radius: 4px;">
   <table style="width: 100%; border-collapse: collapse; font-family: Roboto, sans-serif;">
     <thead>
@@ -85,6 +85,7 @@
         <th style="padding: 12px; text-align: center; color: #495057;">Acciones</th>
       </tr>
     </thead>
+    <br>
     <tbody>
       @for(loteP of loteProdcuto; track loteP.id; let i = $index){
         <tr style="border-bottom: 1px solid #eee;" class="fila-tabla">

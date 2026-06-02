@@ -12,8 +12,8 @@
       <form [formGroup]="signUpFormGroup" (ngSubmit)="onSubmit()">
         <!-- Campo de Usuario/Email -->
         <mat-form-field appearance="outline" style="width: 100%;">
-          <mat-label>Usuario o Email</mat-label>
-          <input matInput type="email" required formControlName="usuario" name="usuario">
+          <mat-label>Usuario </mat-label>
+          <input matInput type="text" required formControlName="usuario" name="usuario">
           <mat-icon matSuffix>person</mat-icon>
         </mat-form-field>
         <!-- Campo de Contraseña -->

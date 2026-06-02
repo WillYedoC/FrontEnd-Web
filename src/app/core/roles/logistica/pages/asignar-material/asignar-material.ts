@@ -421,7 +421,7 @@ eliminarMaterialSeleccionado(material: any): void {
     if (!e) return '';
 
     return `
-      ${e.id_emergencia}
+      ${e.tiposEmergencia[0]?.tipoEmergencia?.codigo || 'Sin código'}
       - ${e.nombrePersona}
       - ${e.direccion}
     `;
